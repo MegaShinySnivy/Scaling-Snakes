@@ -86,7 +86,7 @@ spec:
             main:
               image:
                 repository: docker.io/valkey/valkey
-                tag: 9.1-alpine@sha256:56729e68bdda139cbd3f6a2538683dc3523325fc5711ea1a379938f1b37893f0
+                tag: 9.1-alpine@sha256:b5ad35cc4be7a7a7188cbcc76dbd319dfa1b1d65b7bca00dbf67b1b6ca31aeff
                 pullPolicy: IfNotPresent
       persistence:
         data:
