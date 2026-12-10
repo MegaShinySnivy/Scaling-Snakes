@@ -19,7 +19,7 @@ jobs:
         resource: ["helmrelease", "kustomization"]
     steps:
       - name: Setup Flux CLI
-        uses: fluxcd/flux2/action@a5f89e58fdd6ee4e803ab1694c96f7e5b9983a9f # main
+        uses: fluxcd/flux2/action@09f6352505c0dc638033e78c185c5a8ac09fad9d # main
         with:
           # Flux CLI version e.g. 2.0.0.
           # Defaults to latest stable release.
