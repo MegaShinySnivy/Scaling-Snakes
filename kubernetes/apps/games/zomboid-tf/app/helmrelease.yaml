@@ -45,7 +45,7 @@ spec:
           main:
             image:
               repository: danixu86/project-zomboid-dedicated-server
-              tag: latest@sha256:5ece81f2940e13bc6a9dd76dcbc92ae20e7459188845c3c66f05065e172d8ef5
+              tag: latest@sha256:dd1bbc65e88a55815ac0ccb58081d9f6aaf62edd61e012178e36e09026c53190
             envFrom:
               - secretRef:
                   name: admin-secret
