@@ -39,7 +39,7 @@ spec:
           main:
             image:
               repository: ghcr.io/megashinysnivy/aurum-site
-              tag: latest@sha256:1863f6ec96c000db246e9372366779b6e7a0e56d641b1b81ccbab9da766b9070
+              tag: latest@sha256:03a6edf373986005d923793ed7a6b4a96f5efef6b86558ddd78d69d9fce1b0dc
             env:
               TZ: America/Chicago
     service:
