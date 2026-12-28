@@ -43,7 +43,7 @@ spec:
               repository: ghcr.io/home-operations/radarr
       # @default -- chart.appVersion
               tag:
-                 6.4.0.10540@sha256:d380d69c729b4116d224ebb0b4909ff22395fc7b78e8a1976c43ae09430ffc5a
+                 7.2.0.11156@sha256:fdb20f9fc00c36a098ba237c1d21e296e1234c8754ce07d828be164d19040b45
       # -- image pull policy
               pullPolicy: IfNotPresent
             envFrom:
