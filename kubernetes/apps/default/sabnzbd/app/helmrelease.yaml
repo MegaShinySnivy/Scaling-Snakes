@@ -42,7 +42,7 @@ spec:
       # -- image repository
               repository: ghcr.io/home-operations/sabnzbd
       # @default -- chart.appVersion
-              tag: 5.0.4@sha256:457be5fad7b83c338a981f1945e1ecae2dedd0cc81cdd2992673b0dc84fc2890
+              tag: 5.2.1@sha256:54aabb92a5d9c403bbe63ec1f6932826bf327331014a0fda86dd7acd7513b628
       # -- image pull policy
               pullPolicy: IfNotPresent
             envFrom:
